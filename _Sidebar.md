@@ -2,7 +2,7 @@
 
 ## [0. .github](./.github)
 
-## [1. notkaramel](.notkaramel)
+## [1. notkaramel](notkaramel)
 
 ## [2. notkaramel.github.io](./notkaramel.github.io)
 ### [2.1. Frontend](./Frontend)
