@@ -4,10 +4,10 @@
 1. notkaramel: everything about me
   - [That ✨ _special_ ✨ repo](./notkaramel)
   - [Everything Linux](./linux)
-    - [Arch Installation Guide](./ArchInstallation.md)
-    - [Core Packages](./CorePackages.md)
-    - [i3 Configuration](./i3Configuration.md)
-    - [Network Configuration](./NetworkConfiguration.md)
+    - [Arch Installation Guide](./ArchInstallation)
+    - [Core Packages](./CorePackages)
+    - [i3 Configuration](./i3Configuration)
+    - [Network Configuration](./NetworkConfiguration)
   - dotfiles
 
 2. [notkaramel.github.io](./notkaramel.github.io)
