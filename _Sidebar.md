@@ -1,13 +1,16 @@
 ### [`notkaramel` wiki](.)
-- [0. .github](./.github)
-- [1. notkaramel](./notkaramel)
-  - [linux](./linux)
-    - [Arch Installation Guide](./linux/ArchInstallation.md)
-    - [Core Packages](./linux/CorePackages.md)
-    - [i3 Configuration](./linux/i3Configuration.md)
-    - [Network Configuration](./linux/NetworkConfiguration.md)
-  - [dotfiles](./dotfiles)
-- [2. notkaramel.github.io](./notkaramel.github.io)
+0. [.github](./.github)
+
+1. notkaramel: everything about me
+  - [That ✨ _special_ ✨ repo](./notkaramel)
+  - [Everything Linux](./linux)
+    - [Arch Installation Guide](./ArchInstallation.md)
+    - [Core Packages](./CorePackages.md)
+    - [i3 Configuration](./i3Configuration.md)
+    - [Network Configuration](./NetworkConfiguration.md)
+  - dotfiles
+
+2. [notkaramel.github.io](./notkaramel.github.io)
     - [2.1. Frontend](./Frontend)
     - [2.2. Backend](./Backend)
     - [2.3. Database](./Database)
