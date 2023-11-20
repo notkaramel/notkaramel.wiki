@@ -211,3 +211,6 @@ configuration {
 @theme "glue_pro_blue"
 
 ```
+
+### Auto-tiling
+- Install `autotiling` (AUR)
